@@ -1,5 +1,3 @@
-# Notes
-
 ## restarting shiny server on hydro-c1-web
 
 1. become 'hydrofcst' (runas hydrofcst <yourshellchoice>)
